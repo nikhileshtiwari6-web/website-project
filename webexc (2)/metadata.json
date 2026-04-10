@@ -1,0 +1,5 @@
+{
+  "name": "Ankuram Learning Point",
+  "description": "Best Coaching Institute in Rajouri Garden Delhi - Where Knowledge Sprouts. Providing quality education for Class 8-12, IIT-JEE, NEET, and Spoken English.",
+  "requestFramePermissions": ["geolocation"]
+}

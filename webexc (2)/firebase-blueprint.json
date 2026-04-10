@@ -1,0 +1,91 @@
+{
+  "entities": {
+    "AdmissionEnquiry": {
+      "title": "Admission Enquiry",
+      "description": "Enquiries from the homepage or contact page",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "class": { "type": "string" },
+        "courseInterested": { "type": "string" },
+        "phone": { "type": "string" },
+        "message": { "type": "string" },
+        "timestamp": { "type": "string", "format": "date-time" }
+      },
+      "required": ["name", "phone", "courseInterested"]
+    },
+    "OnlineAdmission": {
+      "title": "Online Admission",
+      "description": "Full admission form submissions",
+      "type": "object",
+      "properties": {
+        "studentName": { "type": "string" },
+        "fatherName": { "type": "string" },
+        "class": { "type": "string" },
+        "course": { "type": "string" },
+        "phone": { "type": "string" },
+        "email": { "type": "string" },
+        "address": { "type": "string" },
+        "timestamp": { "type": "string", "format": "date-time" }
+      },
+      "required": ["studentName", "fatherName", "phone", "course"]
+    },
+    "Result": {
+      "title": "Student Result",
+      "description": "Toppers and results",
+      "type": "object",
+      "properties": {
+        "studentName": { "type": "string" },
+        "marks": { "type": "string" },
+        "photo": { "type": "string" },
+        "year": { "type": "string" }
+      }
+    },
+    "BlogPost": {
+      "title": "Blog Post",
+      "description": "Announcements and notices",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "content": { "type": "string" },
+        "date": { "type": "string" },
+        "author": { "type": "string" },
+        "category": { "type": "string" }
+      }
+    },
+    "StudyMaterial": {
+      "title": "Study Material",
+      "description": "Downloadable notes and PDFs",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "description": { "type": "string" },
+        "fileUrl": { "type": "string" },
+        "type": { "type": "string" },
+        "class": { "type": "string" }
+      }
+    }
+  },
+  "firestore": {
+    "/enquiries": {
+      "schema": "AdmissionEnquiry",
+      "description": "Collection for admission enquiries"
+    },
+    "/admissions": {
+      "schema": "OnlineAdmission",
+      "description": "Collection for online admission forms"
+    },
+    "/results": {
+      "schema": "Result",
+      "description": "Collection for student results"
+    },
+    "/blog": {
+      "schema": "BlogPost",
+      "description": "Collection for blog posts and notices"
+    },
+    "/study-materials": {
+      "schema": "StudyMaterial",
+      "description": "Collection for study materials"
+    }
+  }
+}
